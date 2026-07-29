@@ -12,22 +12,56 @@
 .about-me {
   padding: 50px 0px;
   padding-bottom: 0;
-  width: 500px;
+  width: 550px;
   max-width: calc(100% - 15px);
 }
 .about-me h3 {
-  font-size: 25px;
+  font-size: 20px;
   text-transform: uppercase;
-  letter-spacing: 7px;
+  letter-spacing: 5px;
   font-weight: 400;
   color: var(--accentColor);
+  margin-bottom: 15px;
 }
 
-.about-me p {
-  font-size: 33px;
+.about-me p.para {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0.3px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.about-edu {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border-left: 3px solid var(--accentColor);
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.edu-title {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accentColor);
   font-weight: 600;
-  line-height: 36px;
-  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.edu-details {
+  font-size: 15px;
+  color: #fff;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.edu-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  margin-top: 4px;
 }
 
 @media only screen and (min-width: 600px) {
@@ -37,7 +71,7 @@
 }
 @media only screen and (min-width: 768px) {
   .about-me {
-    width: 500px;
+    width: 550px;
     max-width: calc(100% - 70px);
     transform: translateY(0%);
   }
@@ -56,16 +90,28 @@
   }
   .about-me {
     padding: 0px;
-    width: 50%;
+    width: 48%;
   }
-  .about-me p {
-    font-size: 1.9vw;
-    line-height: 2.3vw;
+  .about-me p.para {
+    font-size: 1.15vw;
+    line-height: 1.6vw;
+  }
+  .edu-details {
+    font-size: 0.95vw;
+  }
+  .edu-sub {
+    font-size: 0.82vw;
   }
 }
 @media only screen and (min-width: 1950px) {
-  .about-me p {
-    font-size: 2.5rem;
-    line-height: 2.7rem;
+  .about-me p.para {
+    font-size: 1.3rem;
+    line-height: 1.9rem;
+  }
+  .edu-details {
+    font-size: 1.1rem;
+  }
+  .edu-sub {
+    font-size: 0.95rem;
   }
 }

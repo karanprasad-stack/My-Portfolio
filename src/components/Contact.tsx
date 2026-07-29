@@ -14,10 +14,20 @@ const Contact = () => {
                 karanprasad7898@gmail.com
               </a>
             </p>
-            <h4>Education</h4>
-            <p>B.TECH ( CSE )</p>
+            <h4>Phone & Location</h4>
+            <p>
+              <a href="tel:9661919801" data-cursor="disable">+91 9661919801</a>
+              <br />
+              Jaipur, Rajasthan, India
+            </p>
           </div>
           <div className="contact-box">
+            <h4>Education</h4>
+            <p>
+              B.TECH ( CSE )
+              <br />
+              Vivekananda Global University (CGPA: 7.8/10)
+            </p>
             <h4>Social</h4>
             <a
               href="https://github.com/karanprasad-stack"
@@ -28,7 +38,7 @@ const Contact = () => {
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/karan-prasad-5a5794214"
+              href="https://linkedin.com/in/karan-prasad-5a5794214"
               target="_blank"
               data-cursor="disable"
               className="contact-social"

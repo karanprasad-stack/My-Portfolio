@@ -15,37 +15,25 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Project-Based Intern</h4>
-                <h5>CoE-SENSRS, IIT Ropar</h5>
-              </div>
-              <h3>01/2026 – Present</h3>
-            </div>
-            <p>
-              Designed and integrated interactive Power BI dashboards into the SENSRS web platform. Resolved frontend and backend issues, improving responsiveness and user experience. Maintained secure and version-controlled development practices.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
                 <h4>Full Stack Developer Intern</h4>
-                <h5>Lavanta Naturals</h5>
+                <h5>Lavanta Naturals — Jaipur</h5>
               </div>
-              <h3>01/2026 – Present</h3>
+              <h3>01/2026 – 06/2026</h3>
             </div>
             <p>
-              Built and deployed full-stack e-commerce website using the MERN stack. Developed authentication systems and REST APIs. Collaborated on scalable product architecture and performance optimization.
+              Engineered a production-ready e-commerce platform using React.js, Node.js, Express.js, and MongoDB. Designed RESTful APIs, JWT authentication, and role-based access control. Integrated Resend, MSG91, and Razorpay for email verification, OTP authentication, and payments. Delivered catalog, wishlist, shopping cart, promo codes, order management, and managed deployment on Netlify using Git/GitHub.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
                 <h4>Web Developer Intern</h4>
-                <h5>Octopyder Services Pvt. Ltd.</h5>
+                <h5>Octopyder Services Pvt. Ltd. — Jaipur</h5>
               </div>
               <h3>05/2025 – 08/2025</h3>
             </div>
             <p>
-              Built responsive web interfaces using HTML, CSS, and JavaScript. Integrated frontend with backend systems. Optimized UI performance across devices.
+              Developed responsive web interfaces using HTML5, CSS3, JavaScript, and Bootstrap. Integrated frontend components with backend APIs to build dynamic web applications. Improved application responsiveness, resolved UI compatibility issues across browsers, and collaborated using Git.
             </p>
           </div>
         </div>

@@ -122,21 +122,25 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>BACKEND & TOOLS</h3>
+              <h4>Scalable Systems & Databases</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Architecting secure RESTful APIs, authentication workflows, and robust database models across backend and cloud deployment platforms.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Node.js</div>
+                <div className="what-tags">Express.js</div>
                 <div className="what-tags">Java</div>
                 <div className="what-tags">Python</div>
                 <div className="what-tags">MongoDB</div>
                 <div className="what-tags">MySQL</div>
                 <div className="what-tags">REST APIs</div>
+                <div className="what-tags">Authentication</div>
+                <div className="what-tags">Git & GitHub</div>
+                <div className="what-tags">Postman</div>
                 <div className="what-tags">Power BI</div>
+                <div className="what-tags">Netlify & Render</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -5,22 +5,28 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Library Management System",
-    category: "Full Stack",
-    tools: "MERN Stack, REST APIs",
-    image: "/images/library.png", // Will need to handle missing images later if applicable, but keep same format
+    title: "Lavanta Naturals (E-Commerce)",
+    category: "Full-Stack Web App (01/2026 – 06/2026)",
+    tools: "React.js, Node.js, Express.js, MongoDB, Razorpay, Resend, JWT",
+    image: "/images/lavanta.png",
   },
   {
-    title: "Video Conferencing SDK",
-    category: "Web Application",
-    tools: "React.js, Node.js, WebRTC, Socket.io",
+    title: "Video Conferencing Platform",
+    category: "Real-Time Web App (10/2025 – 12/2025)",
+    tools: "React.js, Node.js, WebRTC, Socket.io, MongoDB, Material UI",
     image: "/images/video.png",
   },
   {
-    title: "AWS S3 Basic",
-    category: "Certificate",
-    tools: "Code Red 3.0 Triathlon",
-    image: "/images/certificate.png",
+    title: "Expense Tracker & Budgeting",
+    category: "FinTech Web App (06/2026 – 08/2026)",
+    tools: "React.js, Node.js, Express.js, MongoDB, JWT, Helmet Security",
+    image: "/images/expense.png",
+  },
+  {
+    title: "Certificates & Achievements",
+    category: "Certifications",
+    tools: "AWS S3 Basics • Code Red 3.0 Triathlon",
+    image: "/images/certificates.png",
   },
 ];
 
