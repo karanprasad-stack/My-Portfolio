@@ -1,69 +1,59 @@
-# 🚀 Interactive 3D Developer Portfolio
+# Karan Prasad - Full Stack Developer Portfolio
 
-Welcome to the repository of my interactive 3D developer portfolio website. This is a premium, high-performance portfolio showcasing my skills, projects, and professional experience as a Full-Stack Developer.
+This repository contains **Karan Prasad's** personal developer portfolio web application and backend API services, organized into separate dedicated folders for easy maintenance and automated deployment.
 
-The application leverages **Three.js (React Three Fiber)** for immersive 3D graphics, **Rapier Physics** for dynamic simulations, and **GSAP** for smooth scroll-based micro-animations.
+## Repository Architecture
 
----
-
-## 🌟 Key Features
-
-- **Interactive 3D Physics Canvas**: Dynamic 3D physics environment where tech stack spheres interact with user pointer movements (using React Three Fiber + Rapier Physics).
-- **GSAP-powered Animations**: Seamless scroll-triggered transitions and micro-animations that deliver a premium, responsive UX.
-- **Dynamic Project Carousel**: Custom-built, interactive showcase displaying key projects like Library Management System and Video Conferencing SDK.
-- **Fully Responsive Design**: Optimized layouts for desktops, tablets, and mobile devices.
-- **Modern Tech Stack**: Developed using TypeScript, React 18, and Vite.
-
----
-
-## 🛠️ Tech Stack & Libraries
-
-- **Framework**: [React.js](https://react.dev/) (v18)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Bundler & Dev Server**: [Vite](https://vitejs.dev/)
-- **3D Graphics**: [Three.js](https://threejs.org/) & [React Three Fiber (R3F)](https://r3f.docs.pmnd.rs/)
-- **3D Physics**: [@react-three/rapier](https://github.com/pmndrs/react-three-rapier)
-- **Animations**: [GSAP (GreenSock Animation Platform)](https://gsap.com/) & `@gsap/react`
-- **Styling**: Vanilla CSS (modular and responsive)
-- **Icons**: React Icons
-
----
-
-## 🚀 Getting Started & Installation
-
-To run this project locally, make sure you have [Node.js](https://nodejs.org/) installed.
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/karanprasad-stack/My-Portfolio.git
-cd My-Portfolio/karan-portfolio
+```
+karan-portfolio/
+├── frontend/                  # React + Vite + Three.js Frontend Application
+│   ├── src/                   # React components & styles
+│   ├── public/                # Public assets & project images
+│   ├── index.html             # Site entrypoint
+│   ├── package.json           # Frontend dependencies & scripts
+│   └── vite.config.ts         # Vite build configuration
+│
+├── backend/                   # Express.js REST API Server
+│   ├── routes/                # API route handlers
+│   ├── server.js              # Express app entrypoint
+│   ├── package.json           # Backend dependencies & scripts
+│   └── .env.example           # Environment variables configuration
+│
+├── netlify.toml               # Automatic Netlify configuration
+└── package.json               # Root workspace scripts
 ```
 
-### 2. Install Dependencies
-```bash
-npm install
-```
+## Running Locally
 
-### 3. Run Development Server
+### Frontend (React + Vite)
 ```bash
 npm run dev
+# Or: cd frontend && npm run dev
 ```
-Open your browser and navigate to `http://localhost:5173`.
+Access frontend at `http://localhost:5173`.
 
-### 4. Build for Production
+### Backend (Node.js Express)
 ```bash
-npm run build
+npm run dev:backend
+# Or: cd backend && npm run dev
 ```
+Access backend API at `http://localhost:5000`.
 
 ---
 
-## ℹ️ Important Notes
+## Deployment Guide
 
-> [!NOTE]
-> This repository uses **GSAP Trial plugins** for testing purposes. If you plan to deploy this project in production, you should obtain a commercial license or replace the trial components with standard GSAP features. For more information, visit the [GSAP Installation Docs](https://gsap.com/docs/v3/Installation/).
+### Deploying Frontend (Netlify / Vercel)
+1. Link your GitHub repository (`karanprasad-stack/My-Portfolio`) to **Netlify** or **Vercel**.
+2. **Netlify**: Auto-detected via included `netlify.toml` (`base: frontend`, `publish: dist`).
+3. **Vercel**:
+   - **Root Directory**: `frontend`
+   - **Framework Preset**: Vite
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
 
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE) - see the [LICENSE](LICENSE) file for details.
+### Deploying Backend (Render / Railway)
+1. Connect repository to **Render** or **Railway**.
+2. **Root Directory**: `backend`
+3. **Build Command**: `npm install`
+4. **Start Command**: `node server.js`
